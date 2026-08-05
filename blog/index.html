@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog — Everglades Kayaking Tips, Wildlife &amp; Safety | Everglades Kayaking</title>
+<meta name="description" content="Kayaking tips, wildlife guides, and safety advice for paddling the Everglades and its mangrove tunnels, from Florida's most experienced kayak outfitter.">
+<link rel="canonical" href="https://www.evergladeskayaking.com/blog/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Everglades Kayaking — Blog">
+<meta property="og:url" content="https://www.evergladeskayaking.com/blog/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--primary:#1A6B3C;--primary-dk:#0D3B20;--primary-lt:#2E8B57;--accent-lt:#C49A28;--teal:#1B7A6B;--bg-tint:#D4E6CC;--offwhite:#E1ECDB;--card:#eef5ea;--text:#2C3620;--text-light:#5D6B50;--line:#c2d8b8;--font-head:'Montserrat',sans-serif;--font-body:'Open Sans',sans-serif}
+html{scroll-behavior:smooth}
+body{font-family:var(--font-body);color:var(--text);background:var(--bg-tint);line-height:1.7;font-size:17px;overflow-x:hidden}
+a{text-decoration:none;color:inherit}img{display:block;max-width:100%}
+.topbar{background:var(--primary-dk);color:rgba(255,255,255,.88);font-family:var(--font-head);font-size:.78rem;font-weight:500}
+.topbar .in{max-width:1180px;margin:0 auto;padding:.45rem 1.5rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.4rem}
+.topbar a{color:rgba(255,255,255,.88)}.topbar .in>div{display:flex;gap:1.1rem;flex-wrap:wrap;align-items:center}
+@media(max-width:620px){.tb-hide{display:none}}
+nav.site{background:var(--offwhite);box-shadow:0 2px 14px rgba(13,59,32,.12);position:sticky;top:0;z-index:100}
+nav.site .in{max-width:1180px;margin:0 auto;padding:0 1.5rem;display:flex;align-items:center;justify-content:space-between;min-height:70px;gap:1rem}
+.logo{display:flex;flex-direction:column;line-height:1.15}
+.logo .main{font-family:var(--font-head);font-weight:800;color:var(--primary-dk);font-size:1.05rem}
+.logo .sub{font-size:.64rem;font-weight:600;letter-spacing:.04em;color:var(--primary);text-transform:uppercase;margin-top:2px}
+.navlinks{display:flex;align-items:center;gap:.15rem;flex-wrap:wrap}
+.navlinks a{font-family:var(--font-head);font-weight:600;font-size:.82rem;text-transform:uppercase;color:var(--primary-dk);padding:.5rem .55rem;border-radius:5px}
+.navlinks a.book{background:var(--accent-lt);color:#3a2c05;padding:.55rem 1rem;margin-left:.3rem}
+.navtoggle{display:none;background:none;border:0;font-size:1.5rem;color:var(--primary-dk);cursor:pointer}
+.mobile{display:none;flex-direction:column;background:var(--primary-dk);padding:.6rem 1.5rem 1.2rem}.mobile.open{display:flex}
+.mobile a{color:#fff;font-family:var(--font-head);font-weight:600;text-transform:uppercase;font-size:.85rem;padding:.55rem 0;border-bottom:1px solid rgba(255,255,255,.12)}
+@media(max-width:960px){.navlinks{display:none}.navtoggle{display:block}}
+.blog-hero{background:linear-gradient(135deg,#0D3B20 0%,#1A6B3C 60%,#2E8B57 100%);color:#fff;text-align:center;padding:3.4rem 1.4rem}
+.blog-hero h1{font-family:var(--font-head);font-weight:800;font-size:clamp(1.8rem,4vw,2.6rem)}
+.blog-hero p{color:rgba(255,255,255,.9);max-width:640px;margin:.8rem auto 0}
+.grid{max-width:1080px;margin:2.4rem auto;padding:0 1.3rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.5rem}
+.pc{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 8px 30px rgba(13,59,32,.1);transition:transform .2s,box-shadow .2s}
+.pc:hover{transform:translateY(-4px);box-shadow:0 14px 40px rgba(13,59,32,.18)}
+.pc .thumb{height:170px;background:linear-gradient(160deg,#0D3B20,#2E8B57);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.92);font-family:var(--font-head);font-weight:700;letter-spacing:.05em;text-transform:uppercase;font-size:.85rem}
+.pc .body{padding:1.4rem;display:flex;flex-direction:column;flex:1}
+.pc .tag{font-family:var(--font-head);text-transform:uppercase;letter-spacing:.08em;font-size:.72rem;color:var(--primary);font-weight:700}
+.pc h2{font-family:var(--font-head);color:var(--primary-dk);font-size:1.2rem;margin:.5rem 0 .6rem;line-height:1.3}
+.pc p{color:var(--text-light);font-size:.95rem;flex:1}
+.pc .read{margin-top:1rem;font-family:var(--font-head);font-weight:700;text-transform:uppercase;font-size:.8rem;color:var(--accent-lt)}
+footer{background:var(--primary-dk);color:rgba(255,255,255,.82);text-align:center;padding:2.5rem 1.5rem;font-size:.9rem}
+footer .fn{font-family:var(--font-head);font-weight:800;color:#fff;font-size:1.1rem}
+footer a{color:var(--accent-lt)}footer .sub{font-size:.78rem;color:rgba(255,255,255,.6);text-transform:uppercase;letter-spacing:.04em;margin-top:.2rem}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="in">
+  <div><a href="tel:2396953633">📞 (239) 695-3633</a><a class="tb-hide" href="mailto:EvergladesKayaking@gmail.com">EvergladesKayaking@gmail.com</a></div>
+  <div><span class="tb-hide">32016 Tamiami Trail East, Naples FL</span></div>
+</div></div>
+<nav class="site"><div class="in">
+  <a class="logo" href="/"><span class="main">Everglades Kayaking</span><span class="sub">A Division of Everglades Area Tours</span></a>
+  <div class="navlinks">
+    <a href="/#tours">Tours</a><a href="/about-us">About</a><a href="/#pricing">Pricing</a>
+    <a href="/faq">FAQ</a><a href="/blog">Blog</a><a href="/contact">Contact</a>
+    <a class="book" href="https://fareharbor.com/embeds/book/everglades-boattours/?full-items=yes&flow=336425" target="_blank" rel="noopener">Book Now</a>
+  </div>
+  <button class="navtoggle" id="navtoggle" aria-label="Menu">☰</button>
+</div></nav>
+<div class="mobile" id="mobile">
+  <a href="/#tours">Tours</a><a href="/about-us">About</a><a href="/#pricing">Pricing</a>
+  <a href="/faq">FAQ</a><a href="/blog">Blog</a><a href="/contact">Contact</a>
+  <a href="https://fareharbor.com/embeds/book/everglades-boattours/?full-items=yes&flow=336425" target="_blank" rel="noopener">Book Now</a>
+</div>
+<header class="blog-hero">
+  <h1>The Everglades Kayaking Blog</h1>
+  <p>Paddling tips, wildlife guides, and honest safety advice for the mangrove tunnels and backcountry of the Everglades.</p>
+</header>
+<section class="grid">
+  <a class="pc" href="/blog/is-it-safe-to-kayak-with-alligators/">
+    <div class="thumb">Safety Guide</div>
+    <div class="body">
+      <span class="tag">Kayak Safety</span>
+      <h2>Is It Safe to Kayak With Alligators in the Everglades?</h2>
+      <p>The question we hear most — answered honestly. Why gators leave paddlers alone, the real rules for staying safe, and how a guided tour makes it easy.</p>
+      <span class="read">Read more →</span>
+    </div>
+  </a>
+</section>
+<footer>
+  <p class="fn">Everglades Kayaking</p>
+  <p class="sub">A Division of Everglades Area Tours · Since the 1990s</p>
+  <p style="margin-top:.6rem;">32016 Tamiami Trail East, Naples, FL 34114 · <a href="tel:2396953633">(239) 695-3633</a></p>
+  <p style="margin-top:.7rem;"><a href="/">Home</a> · <a href="/#tours">Tours</a> · <a href="/faq">FAQ</a> · <a href="/contact">Contact</a></p>
+</footer>
+<script>var t=document.getElementById('navtoggle'),m=document.getElementById('mobile');if(t&&m){t.addEventListener('click',function(){m.classList.toggle('open')})}</script>
+</body>
+</html>
